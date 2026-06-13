@@ -1,0 +1,26 @@
+body {
+    background-color: #000000;
+}
+
+#clock {
+    width: 350px;
+    margin: 100px auto;
+    text-align: center;
+    font-size: 50px;
+    font-family: monospace;
+    background-color: #0400ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#soat {
+    color: #fec703;
+}
+
+#daqiqa {
+    color: #ff1044;
+}
+
+#soniya {
+    color:  #66ff00;
+}
